@@ -1,0 +1,69 @@
+city:
+  name: "Chandigarh"
+  state: "Chandigarh (UT)"
+  country: "India"
+  timezone: "Asia/Kolkata"
+  center:
+    latitude: 30.7333
+    longitude: 76.7794
+  # Bounding box: [west_lon, south_lat, east_lon, north_lat]
+  # Covers Sector 17, Sector 22, Sector 35, PGIMER, Sukhna Lake & Industrial Area Phase I
+  bbox:
+    west: 76.7400
+    south: 30.7000
+    east: 76.8200
+    north: 30.7650
+
+zones:
+  - code: "CHD-Z1"
+    name: "Sector 17 & Central Civic Core"
+    type: "commercial"
+    population_est: 42000
+    center: [30.7415, 76.7827]
+    base_energy_mw: 28.5
+    base_water_m3h: 620.0
+    flood_susceptibility: 0.25
+
+  - code: "CHD-Z2"
+    name: "Sector 12 Medical & University Hub (PGIMER)"
+    type: "institutional"
+    population_est: 55000
+    center: [30.7640, 76.7750]
+    base_energy_mw: 34.0
+    base_water_m3h: 780.0
+    flood_susceptibility: 0.20
+
+  - code: "CHD-Z3"
+    name: "Sector 22 & Sector 35 Residential-Transit Belt"
+    type: "residential_mixed"
+    population_est: 88000
+    center: [30.7245, 76.7620]
+    base_energy_mw: 41.0
+    base_water_m3h: 1120.0
+    flood_susceptibility: 0.35
+
+  - code: "CHD-Z4"
+    name: "Sukhna Lake & Northeastern Eco-Catchment"
+    type: "ecological_recreational"
+    population_est: 18000
+    center: [30.7421, 76.8188]
+    base_energy_mw: 11.5
+    base_water_m3h: 290.0
+    flood_susceptibility: 0.65
+
+  - code: "CHD-Z5"
+    name: "Industrial Area Phase I & Southern Logistics"
+    type: "industrial"
+    population_est: 47000
+    center: [30.7065, 76.8015]
+    base_energy_mw: 64.0
+    base_water_m3h: 950.0
+    flood_susceptibility: 0.55
+
+safety_constraints:
+  advisory_only: true
+  min_green_signal_sec: 12
+  max_green_signal_sec: 90
+  critical_reservoir_pct: 20.0
+  substation_overload_threshold: 0.92
+  severe_aqi_threshold: 300.0

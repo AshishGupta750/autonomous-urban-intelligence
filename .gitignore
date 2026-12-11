@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Environment & Secrets
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Generated ML & SUMO artifacts
+data/models/*.joblib
+data/sumo/*.osm
+data/sumo/*.xml
+data/sumo/*.sumocfg
+
+# macOS
+.DS_Store
