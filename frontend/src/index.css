@@ -6,3 +6,18 @@
   background: #0f172a;
   font-family: inherit;
 }
+
+/* Dark-themed OpenStreetMap tiles without any third-party API key watermarks */
+.aui-dark-osm-tiles {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(85%);
+}
+/* Full-India High-Precision Road & Hydrography Cartographic Overlays */
+.aui-india-roads-overlay {
+  filter: brightness(1.85) contrast(1.45) saturate(1.35);
+  mix-blend-mode: screen;
+}
+
+.aui-india-hydro-overlay {
+  filter: brightness(1.6) contrast(1.5) saturate(2.2) hue-rotate(-8deg);
+  mix-blend-mode: screen;
+}

@@ -1,5 +1,6 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
+from backend.app.api import spatial
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.app.api.agents import router as agents_router
@@ -52,6 +53,7 @@ app.include_router(predictions_router)
 app.include_router(agents_router)
 app.include_router(emergency_router)
 app.include_router(india_router)
+app.include_router(spatial.router)
 
 
 @app.get("/")
